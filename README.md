@@ -19,7 +19,7 @@
 
 ### 🧑‍💻 About Me
 
-I’m a Bachelor of Science in Information Technology student at **Camarines Norte State College** (2026 Dean's Lister), specializing in web development, multimedia, and electronics. I love building practical software solutions and exploring the intersection of cloud infrastructure, cybersecurity, and machine learning[cite: 1].
+I’m a Bachelor of Science in Information Technology student at **Camarines Norte State College** (2026 Dean's Lister), specializing in web development, multimedia, and electronics[cite: 1]. I love building practical software solutions—from simulation models and POS systems to Frutiger Aero-inspired web tools—while exploring cloud infrastructure, cybersecurity, and machine learning[cite: 1].
 
 * 🎓 **Student Technologist:** Selected **Microsoft Learn Student Ambassador**, active member of the **NVIDIA Developer Program** and **Google Developer Program**, and former Multimedia Officer I for the CNSC CCMS Information Technology Society[cite: 1].
 * 📜 **Credentials & Certifications:** TESDA **Computer Systems Servicing NC II** holder, Civil Service Sub-Professional Eligible, and certified across 16 courses from **IBM SkillsBuild**, **Cisco Networking Academy**, and **The Open University**[cite: 1].
@@ -31,6 +31,7 @@ I’m a Bachelor of Science in Information Technology student at **Camarines Nor
 
 **Languages & Web Development**
 <p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
   <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" alt="C#" />
@@ -38,7 +39,6 @@ I’m a Bachelor of Science in Information Technology student at **Camarines Nor
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
 </p>
 
 **Cloud, Databases & Networking**
@@ -58,6 +58,24 @@ I’m a Bachelor of Science in Information Technology student at **Camarines Nor
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" />
 </p>
 
+---
+
+### 🚀 Featured Projects
+
+#### 🌐 Web Applications & Productivity Tools
+* **[Fruitger-Aero-Inspired-Productivity-Website](https://github.com/Elletsyrc/Fruitger-Aero-Inspired-Productivity-Website)** — A nostalgic, Frutiger Aero-themed productivity hub built specifically for student programmers (`HTML/CSS/JS`).
+* **[PDF-Merger-and-Cutter-themed-Aero](https://github.com/Elletsyrc/PDF-Merger-and-Cutter-themed-Aero)** — A browser-based PDF utility for merging and splitting documents wrapped in a clean Aero aesthetic (`HTML/JS`).
+* **[Drop-Spreadsheet-Auto-Visualizer](https://github.com/Elletsyrc/Drop-Spreadsheet-Auto-Visualizer)** & **[Simplest-Image-Color-Palette-Extractor](https://github.com/Elletsyrc/Simplest-Image-Color-Palette-Extractor)** — Lightweight drag-and-drop web tools for instant data visualization and color palette extraction (`HTML/JS`).
+
+#### 🤖 Data Science, Simulation & Monitoring
+* **[Weather-Crop-simulation-and-modelling](https://github.com/Elletsyrc/Weather-Crop-simulation-and-modelling)** & **[Weather-Checking-Plant-Feasibility-Analyzer](https://github.com/Elletsyrc/Weather-Checking-Plant-Feasibility-Analyzer)** — Python modeling and analysis tools that evaluate plant survival and crop behavior under varying weather conditions (`Python`).
+**[electrolife](https://github.com/Elletsyrc/electrolife)** — A web-based power monitoring interface and a Philippine-focused electricity calculator Android app (`HTML` • `Java`).
+* **[Microbe-World-Simulator](https://github.com/Elletsyrc/Microbe-World-Simulator)** — An interactive browser-based ecosystem and microbe simulation (`JavaScript`).
+
+#### 💼 Enterprise Systems, Utilities & Games
+* **[POS-and-Inventory-Management-System-in-Java](https://github.com/Elletsyrc/POS-and-Inventory-Management-System-in-Java)** — Multi-role point-of-sale and inventory system supporting `Staff`, `Admin`, and `SuperAdmin` access levels (`Java`).
+* **[POS-and-Inventory-Management-System-in-VB.Net](https://github.com/Elletsyrc/POS-and-Inventory-Management-System-in-VB.Net-made-by-Elletsyrc)** & **[Ice-Cream-Simple-POS-made-in-C#](https://github.com/Elletsyrc/Ice-Cream-Simple-POS-made-in-C-)** — Desktop retail and specialty ice cream shop POS systems (`VB.NET` • `C#`).
+* **[Scientific-C-Calculator](https://github.com/Elletsyrc/Scientific-C-Calculator-)** & **[BasicCalculator](https://github.com/Elletsyrc/BasicCalculator)** — Command-line and JavaFX/FXML scientific calculators (`C++` • `Java`).
 
 ---
 
