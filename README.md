@@ -67,15 +67,30 @@ I'm a Bachelor of Science in Information Technology student at **Camarines Norte
 | Project | What it is | Built with |
 |---|---|---|
 | **Telle Me** (in development) | Anonymous, two-way social well-being support platform to help people voice their thoughts and connect safely | JavaScript, Supabase |
+| [HelpDeskLite](https://github.com/Elletsyrc/HelpDeskLiteByCrystelle) | IT issue tracking for small offices and schools, with ticket owners, priorities, statuses and history | C++ |
+| **Keeply Warranty Vault** (private) | Cloud-synced keeper for warranties, receipts and claim packs | HTML, Tailwind CSS, Supabase |
 | [Frutiger Aero Productivity Website](https://github.com/Elletsyrc/Fruitger-Aero-Inspired-Productivity-Website) | Nostalgic productivity hub built for student programmers | HTML, CSS, JS |
 | [PDF Merger and Cutter](https://github.com/Elletsyrc/PDF-Merger-and-Cutter-themed-Aero) | Browser-based PDF merging and splitting with an Aero look | HTML, JS |
 | [Drop Spreadsheet Auto Visualizer](https://github.com/Elletsyrc/Drop-Spreadsheet-Auto-Visualizer) | Drag-and-drop data visualization | HTML, JS |
 | [Image Color Palette Extractor](https://github.com/Elletsyrc/Simplest-Image-Color-Palette-Extractor) | Drag-and-drop color palette extraction | HTML, JS |
+| [File Management System](https://github.com/Elletsyrc/FileManaSysJava) | File management system in pure Java (work in progress, still unpolished) | Java |
+
+### Cybersecurity
+
+| Project | What it is | Built with |
+|---|---|---|
+| [Cyber Toolkit](https://github.com/Elletsyrc/CyberToolkitByCrystelle) | Defensive toolkit with GUI and CLI: phishing URL detector, log analyzer, port scanner, email header analyzer, PNG steganography and network traffic monitor | Python |
+| [Password Toolkit](https://github.com/Elletsyrc/PasswordToolkitByCrystelle) | Password strength checking and password generation | Python |
+| [FileGuardIan Encryption](https://github.com/Elletsyrc/FileGuardIanEncryptionByCrystelle) | File encryption practice project | Python |
 
 ### Data Science, Simulation and Monitoring
 
 | Project | What it is | Built with |
 |---|---|---|
+| [FraudWatch](https://github.com/Elletsyrc/FraudWatchByCrystelle) | Finds fraud hiding in less than 1% of transactions | Python |
+| [SegmentIQ](https://github.com/Elletsyrc/segmentiq) | K-means customer segmentation dashboard with spreadsheet import and 13 chart types | Python, Flask, Plotly |
+| [Mobile Game Retention A/B Test](https://github.com/Elletsyrc/mobile-game-retention-ab-test) | Bootstrapped retention analysis with interactive dashboards, using made-up sample data | Python, Flask, Streamlit |
+| [WattsCast](https://github.com/Elletsyrc/WattsCastByCrystelle) | Forecasts building and household demand and finds peak-load periods | Python |
 | [Weather Crop Simulation](https://github.com/Elletsyrc/Weather-Crop-simulation-and-modelling) | Models crop behavior under varying weather | Python |
 | [Plant Feasibility Analyzer](https://github.com/Elletsyrc/Weather-Checking-Plant-Feasibility-Analyzer) | Evaluates plant survival under weather conditions | Python |
 | [electrolife](https://github.com/Elletsyrc/electrolife) | Power monitoring web interface and a Philippine-focused electricity calculator Android app | HTML, Java |
