@@ -1,89 +1,103 @@
 <div align="center">
-  <h1>Hi there, I'm Crystelle Villanueva! 💜</h1>
-  <p><strong>BSIT Student • Programmer • Aspiring AI/ML & Cloud/DevOps Engineer</strong></p>
 
-  <p>
-    <a href="https://crystellecore.carrd.co" target="_blank">
-      <img src="https://img.shields.io/badge/Portfolio-crystellecore.carrd.co-7C3AED?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Visit Crystelle's Portfolio Website" />
-    </a>
-    <a href="https://linkedin.com/in/crystellevillanueva-3a54122b9" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-Connect-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect with Crystelle on LinkedIn" />
-    </a>
-    <a href="mailto:crystellevillanueva691@gmail.com">
-      <img src="https://img.shields.io/badge/Email-Contact_Me-5B21B6?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email to Crystelle" />
-    </a>
-  </p>
+<img src="docs/banner.svg" alt="Crystelle Villanueva" width="100%" />
+
+<p>
+  <a href="https://crystellecore.carrd.co">
+    <img src="https://img.shields.io/badge/Portfolio-crystellecore.carrd.co-e07a5f?style=for-the-badge&logo=googlechrome&logoColor=ffffff" alt="Portfolio website" />
+  </a>
+  <a href="https://linkedin.com/in/crystellevillanueva-3a54122b9">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-3d405b?style=for-the-badge&logo=linkedin&logoColor=ffffff" alt="LinkedIn" />
+  </a>
+  <a href="mailto:crystellevillanueva691@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-81b29a?style=for-the-badge&logo=gmail&logoColor=3d405b" alt="Email" />
+  </a>
+</p>
+
 </div>
 
----
+<img src="docs/about.svg" alt="About Me" width="100%" />
 
-### 🔮 About Me
+I'm a Bachelor of Science in Information Technology student at **Camarines Norte State College** (2026 Dean's Lister), specializing in web development, multimedia, and electronics. I love building practical software, from simulation models and POS systems to Frutiger Aero-inspired web tools, while exploring cloud infrastructure, cybersecurity, and machine learning.
 
-I’m a Bachelor of Science in Information Technology student at **Camarines Norte State College** (2026 Dean's Lister), specializing in web development, multimedia, and electronics[cite: 1]. I love building practical software solutions—from simulation models and POS systems to Frutiger Aero-inspired web tools—while exploring cloud infrastructure, cybersecurity, and machine learning[cite: 1].
+<img src="docs/highlights.svg" alt="Highlights" width="100%" />
 
-* 🎓 **Student Technologist:** Selected **Microsoft Learn Student Ambassador**, active member of the **NVIDIA Developer Program** and **Google Developer Program**, and former Multimedia Officer I for the CNSC CCMS Information Technology Society[cite: 1].
-* 📜 **Credentials & Certifications:** TESDA **Computer Systems Servicing NC II** holder, Civil Service Sub-Professional Eligible, and certified across 16 courses from **IBM SkillsBuild**, **Cisco Networking Academy**, and **The Open University**[cite: 1].
-* 🌱 **Currently Exploring:** Cloud architecture, AI/ML fundamentals, network engineering, and full-stack web development[cite: 1].
+- **Student technologist:** Microsoft Learn Student Ambassador, active member of the NVIDIA Developer Program and Google Developer Program, and former Multimedia Officer I for the CNSC CCMS Information Technology Society.
+- **Credentials:** TESDA Computer Systems Servicing NC II holder, Civil Service Sub-Professional Eligible, and certified across 16 courses from IBM SkillsBuild, Cisco Networking Academy, and The Open University.
+- **Currently exploring:** Cloud architecture, AI/ML fundamentals, network engineering, and full-stack web development.
 
----
+<img src="docs/stack.svg" alt="Tech Stack and Tools" width="100%" />
 
-### 🛠️ Tech Stack & Tools
+<p align="center"><b>Languages and Web Development</b></p>
 
-**Languages & Web Development**
-<p>
-  <img src="https://img.shields.io/badge/Java-6D28D9?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Python-7C3AED?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/C++-8B5CF6?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/C%23-9333EA?style=flat-square&logo=csharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/VB.NET-A855F7?style=flat-square&logo=dotnet&logoColor=white" alt="VB.NET" />
-  <img src="https://img.shields.io/badge/HTML5-6D28D9?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-7C3AED?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-8B5CF6?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-3d405b?style=flat-square&logo=openjdk&logoColor=ffffff" alt="Java" />
+  <img src="https://img.shields.io/badge/Python-e07a5f?style=flat-square&logo=python&logoColor=ffffff" alt="Python" />
+  <img src="https://img.shields.io/badge/C++-81b29a?style=flat-square&logo=cplusplus&logoColor=3d405b" alt="C++" />
+  <img src="https://img.shields.io/badge/C%23-f2cc8f?style=flat-square&logo=dotnet&logoColor=3d405b" alt="C#" />
+  <img src="https://img.shields.io/badge/VB.NET-3d405b?style=flat-square&logo=dotnet&logoColor=ffffff" alt="VB.NET" />
+  <img src="https://img.shields.io/badge/HTML5-e07a5f?style=flat-square&logo=html5&logoColor=ffffff" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-81b29a?style=flat-square&logo=css&logoColor=3d405b" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-f2cc8f?style=flat-square&logo=javascript&logoColor=3d405b" alt="JavaScript" />
 </p>
 
-**Cloud, Databases & Networking**
-<p>
-  <img src="https://img.shields.io/badge/AWS-5B21B6?style=flat-square&logo=amazonwebservices&logoColor=white" alt="Amazon Web Services" />
-  <img src="https://img.shields.io/badge/Google_Cloud-6D28D9?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud" />
-  <img src="https://img.shields.io/badge/Firebase-7C3AED?style=flat-square&logo=firebase&logoColor=white" alt="Firebase" />
-  <img src="https://img.shields.io/badge/Supabase-9333EA?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
-  <img src="https://img.shields.io/badge/Cisco_Packet_Tracer-A855F7?style=flat-square&logo=cisco&logoColor=white" alt="Cisco Packet Tracer" />
+<p align="center"><b>Cloud, Databases and Networking</b></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/AWS-3d405b?style=flat-square&logo=amazonwebservices&logoColor=ffffff" alt="Amazon Web Services" />
+  <img src="https://img.shields.io/badge/Google_Cloud-e07a5f?style=flat-square&logo=googlecloud&logoColor=ffffff" alt="Google Cloud" />
+  <img src="https://img.shields.io/badge/Firebase-81b29a?style=flat-square&logo=firebase&logoColor=3d405b" alt="Firebase" />
+  <img src="https://img.shields.io/badge/Supabase-f2cc8f?style=flat-square&logo=supabase&logoColor=3d405b" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Cisco_Packet_Tracer-3d405b?style=flat-square&logo=cisco&logoColor=ffffff" alt="Cisco Packet Tracer" />
 </p>
 
-**Design, Hardware & Productivity**
-<p>
-  <img src="https://img.shields.io/badge/UI%2FUX_Wireframing-5B21B6?style=flat-square&logo=figma&logoColor=white" alt="UI/UX Wireframing and Prototyping" />
-  <img src="https://img.shields.io/badge/Arduino-6D28D9?style=flat-square&logo=arduino&logoColor=white" alt="Arduino Electronics" />
-  <img src="https://img.shields.io/badge/Git-7C3AED?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/VS_Code-8B5CF6?style=flat-square&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" />
+<p align="center"><b>Design, Hardware and Productivity</b></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/UI%2FUX_Wireframing-3d405b?style=flat-square&logo=figma&logoColor=ffffff" alt="UI/UX Wireframing" />
+  <img src="https://img.shields.io/badge/Arduino-e07a5f?style=flat-square&logo=arduino&logoColor=ffffff" alt="Arduino" />
+  <img src="https://img.shields.io/badge/Git-81b29a?style=flat-square&logo=git&logoColor=3d405b" alt="Git" />
+  <img src="https://img.shields.io/badge/VS_Code-f2cc8f?style=flat-square&logo=vscodium&logoColor=3d405b" alt="Visual Studio Code" />
 </p>
 
----
+<img src="docs/projects.svg" alt="Featured Projects" width="100%" />
 
-### 🚀 Featured Projects
+### Web Applications and Productivity Tools
 
-#### 🌐 Web Applications & Productivity Tools
-* **Telle Me** *(In Development)* — An anonymous, two-way social well-being support platform designed to help people voice out their thoughts and connect safely (`JavaScript` • `Supabase`).
-* **[Fruitger-Aero-Inspired-Productivity-Website](https://github.com/Elletsyrc/Fruitger-Aero-Inspired-Productivity-Website)** — A nostalgic, Frutiger Aero-themed productivity hub built specifically for student programmers (`HTML/CSS/JS`).
-* **[PDF-Merger-and-Cutter-themed-Aero](https://github.com/Elletsyrc/PDF-Merger-and-Cutter-themed-Aero)** — A browser-based PDF utility for merging and splitting documents wrapped in a clean Aero aesthetic (`HTML/JS`).
-* **[Drop-Spreadsheet-Auto-Visualizer](https://github.com/Elletsyrc/Drop-Spreadsheet-Auto-Visualizer)** & **[Simplest-Image-Color-Palette-Extractor](https://github.com/Elletsyrc/Simplest-Image-Color-Palette-Extractor)** — Lightweight drag-and-drop web tools for instant data visualization and color palette extraction (`HTML/JS`).
+| Project | What it is | Built with |
+|---|---|---|
+| **Telle Me** (in development) | Anonymous, two-way social well-being support platform to help people voice their thoughts and connect safely | JavaScript, Supabase |
+| [Frutiger Aero Productivity Website](https://github.com/Elletsyrc/Fruitger-Aero-Inspired-Productivity-Website) | Nostalgic productivity hub built for student programmers | HTML, CSS, JS |
+| [PDF Merger and Cutter](https://github.com/Elletsyrc/PDF-Merger-and-Cutter-themed-Aero) | Browser-based PDF merging and splitting with an Aero look | HTML, JS |
+| [Drop Spreadsheet Auto Visualizer](https://github.com/Elletsyrc/Drop-Spreadsheet-Auto-Visualizer) | Drag-and-drop data visualization | HTML, JS |
+| [Image Color Palette Extractor](https://github.com/Elletsyrc/Simplest-Image-Color-Palette-Extractor) | Drag-and-drop color palette extraction | HTML, JS |
 
-#### 🤖 Data Science, Simulation & Monitoring
-* **[Weather-Crop-simulation-and-modelling](https://github.com/Elletsyrc/Weather-Crop-simulation-and-modelling)** & **[Weather-Checking-Plant-Feasibility-Analyzer](https://github.com/Elletsyrc/Weather-Checking-Plant-Feasibility-Analyzer)** — Python modeling and analysis tools that evaluate plant survival and crop behavior under varying weather conditions (`Python`).
-* **[electrolife](https://github.com/Elletsyrc/electrolife)** — A web-based power monitoring interface and a Philippine-focused electricity calculator Android app (`HTML` • `Java`).
-* **[Microbe-World-Simulator](https://github.com/Elletsyrc/Microbe-World-Simulator)** — An interactive browser-based ecosystem and microbe simulation (`JavaScript`).
+### Data Science, Simulation and Monitoring
 
-#### 💼 Enterprise Systems, Utilities & Games
-* **[POS-and-Inventory-Management-System-in-Java](https://github.com/Elletsyrc/POS-and-Inventory-Management-System-in-Java)** — Multi-role point-of-sale and inventory system supporting `Staff`, `Admin`, and `SuperAdmin` access levels (`Java`).
-* **[POS-and-Inventory-Management-System-in-VB.Net](https://github.com/Elletsyrc/POS-and-Inventory-Management-System-in-VB.Net-made-by-Elletsyrc)** & **[Ice-Cream-Simple-POS-made-in-C#](https://github.com/Elletsyrc/Ice-Cream-Simple-POS-made-in-C-)** — Desktop retail and specialty ice cream shop POS systems (`VB.NET` • `C#`).
-* **[Scientific-C-Calculator](https://github.com/Elletsyrc/Scientific-C-Calculator-)** & **[BasicCalculator](https://github.com/Elletsyrc/BasicCalculator)** — Command-line and JavaFX/FXML scientific calculators (`C++` • `Java`).
-* **[StackTraceOdyssey](https://github.com/Elletsyrc/StackTraceOdyssey)** & **[BaristaJavaCafe](https://github.com/Elletsyrc/BaristaJavaCafe)** — Text-based horror interactive fiction and an ASCII-art barista simulation game built in pure Java (`Java`).
+| Project | What it is | Built with |
+|---|---|---|
+| [Weather Crop Simulation](https://github.com/Elletsyrc/Weather-Crop-simulation-and-modelling) | Models crop behavior under varying weather | Python |
+| [Plant Feasibility Analyzer](https://github.com/Elletsyrc/Weather-Checking-Plant-Feasibility-Analyzer) | Evaluates plant survival under weather conditions | Python |
+| [electrolife](https://github.com/Elletsyrc/electrolife) | Power monitoring web interface and a Philippine-focused electricity calculator Android app | HTML, Java |
+| [Microbe World Simulator](https://github.com/Elletsyrc/Microbe-World-Simulator) | Interactive ecosystem and microbe simulation | JavaScript |
 
----
+### Enterprise Systems, Utilities and Games
 
-### 📊 GitHub Stats
+| Project | What it is | Built with |
+|---|---|---|
+| [POS and Inventory (Java)](https://github.com/Elletsyrc/POS-and-Inventory-Management-System-in-Java) | Multi-role system with Staff, Admin and SuperAdmin access | Java |
+| [POS and Inventory (VB.NET)](https://github.com/Elletsyrc/POS-and-Inventory-Management-System-in-VB.Net-made-by-Elletsyrc) | Desktop retail point of sale | VB.NET |
+| [Ice Cream POS](https://github.com/Elletsyrc/Ice-Cream-Simple-POS-made-in-C-) | Specialty ice cream shop point of sale | C# |
+| [Scientific Calculator](https://github.com/Elletsyrc/Scientific-C-Calculator-) | Command-line scientific calculator | C++ |
+| [BasicCalculator](https://github.com/Elletsyrc/BasicCalculator) | JavaFX/FXML scientific calculator | Java |
+| [StackTraceOdyssey](https://github.com/Elletsyrc/StackTraceOdyssey) | Text-based horror interactive fiction | Java |
+| [BaristaJavaCafe](https://github.com/Elletsyrc/BaristaJavaCafe) | ASCII-art barista simulation game | Java |
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Elletsyrc&show_icons=true&title_color=c084fc&icon_color=a855f7&text_color=f3e8ff&bg_color=1e1035&hide_border=true" alt="Crystelle's GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Elletsyrc&layout=compact&title_color=c084fc&text_color=f3e8ff&bg_color=1e1035&hide_border=true" alt="Crystelle's Top Languages" />
-</div>
+<img src="docs/stats.svg" alt="GitHub Stats" width="100%" />
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Elletsyrc&show_icons=true&title_color=e07a5f&icon_color=81b29a&text_color=f4f1de&bg_color=3d405b&hide_border=true" alt="Crystelle's GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Elletsyrc&layout=compact&title_color=f2cc8f&text_color=f4f1de&bg_color=3d405b&hide_border=true" alt="Crystelle's top languages" />
+</p>
+
+<img src="docs/footer.svg" alt="Thanks for visiting" width="100%" />
