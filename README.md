@@ -6,8 +6,8 @@
   <a href="https://crystellecore.carrd.co">
     <img src="https://img.shields.io/badge/Portfolio-crystellecore.carrd.co-e07a5f?style=for-the-badge&logo=googlechrome&logoColor=ffffff" alt="Portfolio website" />
   </a>
-  <a href="https://linkedin.com/in/crystellevillanueva-3a54122b9">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-3d405b?style=for-the-badge&logo=linkedin&logoColor=ffffff" alt="LinkedIn" />
+  <a href="https://linkedin.com/in/crystelle-villanueva-3a54122b9">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-3d405b?style=for-the-badge" alt="LinkedIn" />
   </a>
   <a href="mailto:crystellevillanueva691@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact_Me-81b29a?style=for-the-badge&logo=gmail&logoColor=3d405b" alt="Email" />
@@ -31,6 +31,8 @@ I'm a Bachelor of Science in Information Technology student at **Camarines Norte
 <p align="center"><b>Languages and Web Development</b></p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/C-3d405b?style=flat-square&logo=c&logoColor=ffffff" alt="C" />
+  <img src="https://img.shields.io/badge/R-81b29a?style=flat-square&logo=r&logoColor=3d405b" alt="R" />
   <img src="https://img.shields.io/badge/Java-3d405b?style=flat-square&logo=openjdk&logoColor=ffffff" alt="Java" />
   <img src="https://img.shields.io/badge/Python-e07a5f?style=flat-square&logo=python&logoColor=ffffff" alt="Python" />
   <img src="https://img.shields.io/badge/C++-81b29a?style=flat-square&logo=cplusplus&logoColor=3d405b" alt="C++" />
@@ -44,7 +46,7 @@ I'm a Bachelor of Science in Information Technology student at **Camarines Norte
 <p align="center"><b>Cloud, Databases and Networking</b></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/AWS-3d405b?style=flat-square&logo=amazonwebservices&logoColor=ffffff" alt="Amazon Web Services" />
+  <img src="https://img.shields.io/badge/AWS-3d405b?style=flat-square" alt="Amazon Web Services" />
   <img src="https://img.shields.io/badge/Google_Cloud-e07a5f?style=flat-square&logo=googlecloud&logoColor=ffffff" alt="Google Cloud" />
   <img src="https://img.shields.io/badge/Firebase-81b29a?style=flat-square&logo=firebase&logoColor=3d405b" alt="Firebase" />
   <img src="https://img.shields.io/badge/Supabase-f2cc8f?style=flat-square&logo=supabase&logoColor=3d405b" alt="Supabase" />
@@ -66,9 +68,7 @@ I'm a Bachelor of Science in Information Technology student at **Camarines Norte
 
 | Project | What it is | Built with |
 |---|---|---|
-| **Telle Me** (in development) | Anonymous, two-way social well-being support platform to help people voice their thoughts and connect safely | JavaScript, Supabase |
 | [HelpDeskLite](https://github.com/Elletsyrc/HelpDeskLiteByCrystelle) | IT issue tracking for small offices and schools, with ticket owners, priorities, statuses and history | C++ |
-| **Keeply Warranty Vault** (private) | Cloud-synced keeper for warranties, receipts and claim packs | HTML, Tailwind CSS, Supabase |
 | [Frutiger Aero Productivity Website](https://github.com/Elletsyrc/Fruitger-Aero-Inspired-Productivity-Website) | Nostalgic productivity hub built for student programmers | HTML, CSS, JS |
 | [PDF Merger and Cutter](https://github.com/Elletsyrc/PDF-Merger-and-Cutter-themed-Aero) | Browser-based PDF merging and splitting with an Aero look | HTML, JS |
 | [Drop Spreadsheet Auto Visualizer](https://github.com/Elletsyrc/Drop-Spreadsheet-Auto-Visualizer) | Drag-and-drop data visualization | HTML, JS |
@@ -83,15 +83,24 @@ I'm a Bachelor of Science in Information Technology student at **Camarines Norte
 | [Password Toolkit](https://github.com/Elletsyrc/PasswordToolkitByCrystelle) | Password strength checking and password generation | Python |
 | [FileGuardIan Encryption](https://github.com/Elletsyrc/FileGuardIanEncryptionByCrystelle) | File encryption practice project | Python |
 
+### Networking
+
+| Project | What it is | Built with |
+|---|---|---|
+| [Hospital Network Segmentation](https://github.com/Elletsyrc/HospitalNetworkSegmentationByCrystelle) | Segmented hospital network lab with VLANs, HSRP, OSPF, NAT, ACLs and port security | Cisco Packet Tracer, Python |
+| [Smart Farm Network Configuration](https://github.com/Elletsyrc/SmartFarmNetworkConfigurationByCrystelle-) | Practice lab for network engineering and IoT | Python |
+
 ### Data Science, Simulation and Monitoring
 
 | Project | What it is | Built with |
 |---|---|---|
+| [Dimuon Mass Hunter](https://github.com/Elletsyrc/dimuon-mass-hunter-by-Crystelle) | Reconstructs J/psi, Upsilon and Z boson peaks from CERN CMS Open Data | R, Shiny |
+| [Worlds Within Reach](https://github.com/Elletsyrc/worlds-within-reach-by-Crystelle) | Explorer for NASA exoplanet data with a transparent habitability screen | R, Shiny |
+| [Arc and Drag](https://github.com/Elletsyrc/arc-and-drag-by-Crystelle) | Projectile motion simulator comparing ideal and air resistance paths | R, Shiny |
 | [FraudWatch](https://github.com/Elletsyrc/FraudWatchByCrystelle) | Finds fraud hiding in less than 1% of transactions | Python |
 | [SegmentIQ](https://github.com/Elletsyrc/segmentiq) | K-means customer segmentation dashboard with spreadsheet import and 13 chart types | Python, Flask, Plotly |
 | [Mobile Game Retention A/B Test](https://github.com/Elletsyrc/mobile-game-retention-ab-test) | Bootstrapped retention analysis with interactive dashboards, using made-up sample data | Python, Flask, Streamlit |
 | [WattsCast](https://github.com/Elletsyrc/WattsCastByCrystelle) | Forecasts building and household demand and finds peak-load periods | Python |
-| [Weather Crop Simulation](https://github.com/Elletsyrc/Weather-Crop-simulation-and-modelling) | Models crop behavior under varying weather | Python |
 | [Plant Feasibility Analyzer](https://github.com/Elletsyrc/Weather-Checking-Plant-Feasibility-Analyzer) | Evaluates plant survival under weather conditions | Python |
 | [electrolife](https://github.com/Elletsyrc/electrolife) | Power monitoring web interface and a Philippine-focused electricity calculator Android app | HTML, Java |
 | [Microbe World Simulator](https://github.com/Elletsyrc/Microbe-World-Simulator) | Interactive ecosystem and microbe simulation | JavaScript |
@@ -100,6 +109,9 @@ I'm a Bachelor of Science in Information Technology student at **Camarines Norte
 
 | Project | What it is | Built with |
 |---|---|---|
+| [Hospital Management System](https://github.com/Elletsyrc/hospital-management-system-by-Crystelle) | Hospital management system | C |
+| [Hotel Management System](https://github.com/Elletsyrc/Hotel-Management-System-By-Crystelle) | Hotel management system | C |
+| [Library Management System](https://github.com/Elletsyrc/Library-management-system-by-Crystelle) | Library management system | C |
 | [POS and Inventory (Java)](https://github.com/Elletsyrc/POS-and-Inventory-Management-System-in-Java) | Multi-role system with Staff, Admin and SuperAdmin access | Java |
 | [POS and Inventory (VB.NET)](https://github.com/Elletsyrc/POS-and-Inventory-Management-System-in-VB.Net-made-by-Elletsyrc) | Desktop retail point of sale | VB.NET |
 | [Ice Cream POS](https://github.com/Elletsyrc/Ice-Cream-Simple-POS-made-in-C-) | Specialty ice cream shop point of sale | C# |
@@ -110,9 +122,6 @@ I'm a Bachelor of Science in Information Technology student at **Camarines Norte
 
 <img src="docs/stats.svg" alt="GitHub Stats" width="100%" />
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Elletsyrc&show_icons=true&title_color=e07a5f&icon_color=81b29a&text_color=f4f1de&bg_color=3d405b&hide_border=true" alt="Crystelle's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Elletsyrc&layout=compact&title_color=f2cc8f&text_color=f4f1de&bg_color=3d405b&hide_border=true" alt="Crystelle's top languages" />
-</p>
+<img src="docs/languages.svg" alt="Primary languages across 31 public project repositories" width="100%" />
 
 <img src="docs/footer.svg" alt="Thanks for visiting" width="100%" />
